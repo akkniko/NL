@@ -1,0 +1,6 @@
+# id,length,width,height,available
+A1,10,10,10,true
+A2,6,6,6,true
+B1,4,4,20,true
+B2,5,5,5,false
+C1,8,8,8,true
