@@ -1,0 +1,1 @@
+ссылка на видео: https://drive.google.com/file/d/1qKnB9k3Q8Brey518i5buw02YsX_IME40/view?usp=drive_link
