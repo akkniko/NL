@@ -1,0 +1,92 @@
+{
+  "code-runner.runInTerminal": true,
+  "code-runner.fileDirectoryAsCwd": true,
+  "code-runner.saveFileBeforeRun": true,
+  "code-runner.clearPreviousOutput": true,
+
+  // Команды рассчитаны на cmd.exe (см. defaultProfile в конце файла).
+  "code-runner.executorMap": {
+    "fsharp": "powershell -NoProfile -ExecutionPolicy Bypass -File \"run.ps1\"",
+    "julia": "julia \"$fileName\"",
+    "clojure": "clojure \"$fileName\"",
+
+    // algo
+    "haskell": "ghc -O2 -outputdir build $fileName -o knight.exe && knight.exe < input.txt",
+    "ocaml": "ocamlc -o determinant.exe $fileName && determinant.exe < input.txt",
+    "prolog": "swipl -q -s $fileName -g main -t halt < input.txt",
+    "scheme": "racket $fileName < input.txt"
+  },
+  "code-runner.executorMapByFileExtension": {
+    ".fs": "powershell -NoProfile -ExecutionPolicy Bypass -File \"run.ps1\"",
+    ".fsx": "dotnet fsi \"$fileName\"",
+    ".jl": "julia \"$fileName\"",
+    ".clj": "clojure \"$fileName\"",
+
+    // algo
+    ".hs": "ghc -O2 -outputdir build $fileName -o knight.exe && knight.exe < input.txt",
+    ".ml": "ocamlc -o determinant.exe $fileName && determinant.exe < input.txt",
+    ".pro": "swipl -q -s $fileName -g main -t halt < input.txt",
+    ".scm": "racket $fileName < input.txt"
+  },
+
+  // client-server. Сервер открывается в ОТДЕЛЬНОМ окне (start ... cmd /k),
+  // клиент запускается прямо во встроенном терминале VS Code.
+  // Порядок: 1) запустить server-файл, дождаться "listening",
+  //          2) запустить client-файл.
+  "code-runner.executorMapByGlob": {
+    "server.erl": "start \"Erlang server\" cmd /k \"erlc $fileName && erl -noshell -run $fileNameWithoutExt start\"",
+    "client.erl": "erlc $fileName && erl -noshell -run $fileNameWithoutExt main PING -s init stop && erl -noshell -run $fileNameWithoutExt main HELLO -s init stop",
+
+    // Если стоит Rust с MSVC (а не windows-gnu), уберите "-C link-self-contained=yes".
+    "server.rs": "start \"Rust server\" cmd /k \"rustc -O -C link-self-contained=yes $fileName -o $fileNameWithoutExt.exe && $fileNameWithoutExt.exe\"",
+    "client.rs": "rustc -O -C link-self-contained=yes $fileName -o $fileNameWithoutExt.exe && $fileNameWithoutExt.exe && $fileNameWithoutExt.exe 5 1 8 && $fileNameWithoutExt.exe abc",
+
+    // SCALA_LIB задан в terminal.integrated.env.windows ниже.
+    "Server.scala": "start \"Scala server\" cmd /k \"scalac -nowarn -d server.jar $fileName && java -cp \"server.jar;%SCALA_LIB%\\*\" $fileNameWithoutExt\"",
+    "Client.scala": "scalac -nowarn -d client.jar $fileName && java -cp \"client.jar;%SCALA_LIB%\\*\" $fileNameWithoutExt FIND 5 5 5 && java -cp \"client.jar;%SCALA_LIB%\\*\" $fileNameWithoutExt FIND 4 4 19 && java -cp \"client.jar;%SCALA_LIB%\\*\" $fileNameWithoutExt FIND 1 1 1"
+  },
+
+  "files.associations": {
+    "*.fs": "fsharp",
+    "*.fsx": "fsharp",
+    "*.clj": "clojure",
+    "*.jl": "julia",
+    "*.swift": "swift",
+    "*.kt": "kotlin",
+    "*.rs": "rust",
+    "*.scala": "scala",
+    "*.hs": "haskell",
+    "*.ml": "ocaml",
+    "*.pro": "prolog",
+    "*.scm": "scheme",
+    "*.lua": "lua",
+    "*.pl": "perl",
+    "*.rb": "ruby",
+    "*.nim": "nim",
+    "*.exs": "elixir",
+    "*.erl": "erlang",
+    "*.adb": "ada",
+    "*.d": "d"
+  },
+  "files.encoding": "utf8",
+  "files.autoGuessEncoding": false,
+
+  "terminal.integrated.env.windows": {
+    "DOTNET_CLI_HOME": "${workspaceFolder}/.dotnet-home",
+    "NUGET_PACKAGES": "${workspaceFolder}/.nuget-packages",
+    "DOTNET_SKIP_FIRST_TIME_EXPERIENCE": "1",
+    "DOTNET_NOLOGO": "1",
+
+    // Папка lib распакованного Scala 3. Поправьте версию/путь под свою установку.
+    "SCALA_LIB": "${env:LOCALAPPDATA}\\lab-toolchains\\scala3-3.10.1\\lib"
+  },
+
+  "terminal.integrated.profiles.windows": {
+    "cmd UTF-8": {
+      "path": "C:\\Windows\\System32\\cmd.exe",
+      "args": ["/K", "chcp 65001 >nul"],
+      "icon": "terminal-cmd"
+    }
+  },
+  "terminal.integrated.defaultProfile.windows": "cmd UTF-8"
+}

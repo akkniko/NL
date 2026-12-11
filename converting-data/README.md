@@ -32,9 +32,14 @@ clojure -e "(println :ok)"
 
 ```
 cd converting-data\f#
-dotnet build -c Release
-dotnet run -c Release
+powershell -ExecutionPolicy Bypass -File run.ps1
 ```
+
+`run.ps1` задаёт локальные `DOTNET_CLI_HOME` и `NUGET_PACKAGES`
+(`converting-data\f#\.dotnet-home` и `.nuget-packages`), поэтому `dotnet`
+не пытается создавать `C:\Users\<user>\.dotnet`. Если профиль доступен для
+записи, можно запускать и напрямую: `dotnet build -c Release`, затем
+`dotnet run -c Release` (именно в папке проекта, без пути к `Program.fs`).
 
 Если `dotnet restore` предупреждает `NU1900` из-за недоступного nuget.org —
 это не ошибка: FSharp.Core берётся из комплекта SDK, сборка проходит.

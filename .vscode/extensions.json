@@ -1,0 +1,8 @@
+{
+  "recommendations": [
+    "Ionide.Ionide-fsharp",
+    "julialang.language-julia",
+    "betterthantomorrow.calva",
+    "swiftlang.swift-vscode"
+  ]
+}

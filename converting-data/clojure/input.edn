@@ -1,0 +1,5 @@
+{:name "Alice"
+ :age 30
+ :active true
+ :tags ["a" "b"]
+ :address {:city "Moscow" :zip nil}}

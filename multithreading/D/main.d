@@ -17,8 +17,9 @@
  *   N*N чисел            — элементы матрицы по строкам
  *   K                    — размер квадратного блока
  *
- * Сборка:  dmd -O main.d -of=main
- * Запуск:  main < input.txt
+ * Сборка:  dmd -O main.d            (получится main.exe)
+ * Запуск:  Get-Content input.txt | .\main.exe     (PowerShell)
+ *          cmd /c "main.exe < input.txt"          (через cmd)
  */
 
 import std.stdio;

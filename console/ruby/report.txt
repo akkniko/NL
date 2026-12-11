@@ -1,0 +1,3 @@
+Student: Иван Петров
+Marks: 5, 4, 3
+Average: 4.00

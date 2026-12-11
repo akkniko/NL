@@ -1,0 +1,146 @@
+V "GNAT Lib v16"
+M P W=b
+A -mtune=generic
+A -march=x86-64
+P SS ZX
+
+RN
+RV NO_EXCEPTION_HANDLERS
+RV NO_EXCEPTIONS
+RV NO_IO
+RV NO_IMPLICIT_CONDITIONALS
+RV NO_SECONDARY_STACK
+RV NO_STANDARD_STORAGE_POOLS
+RV NO_TASK_HIERARCHY
+RV NO_TASKING
+RV NO_DEFAULT_INITIALIZATION
+RV NO_DYNAMIC_SIZED_OBJECTS
+RV NO_IMPLICIT_LOOPS
+RV MAX_TASK_ENTRIES=2
+RV MAX_TASKS=1+
+
+U main%b		main.adb		6d6347cf NE OO SU
+W ada%s			ada.ads			ada.ali
+W ada.command_line%s	a-comlin.adb		a-comlin.ali
+W ada.integer_text_io%s	a-inteio.ads		a-inteio.ali
+Z ada.real_time%s	a-reatim.adb		a-reatim.ali
+Z ada.strings.text_buffers%s  a-sttebu.adb	a-sttebu.ali
+W ada.text_io%s		a-textio.adb		a-textio.ali
+Z system%s		system.ads		system.ali
+Z system.concat_2%s	s-conca2.adb		s-conca2.ali
+Z system.img_int%s	s-imgint.ads		s-imgint.ali
+Z system.parameters%s	s-parame.adb		s-parame.ali
+Z system.secondary_stack%s  s-secsta.adb	s-secsta.ali
+Z system.soft_links%s	s-soflin.adb		s-soflin.ali
+Z system.task_info%s	s-tasinf.adb		s-tasinf.ali
+Z system.tasking%s	s-taskin.adb		s-taskin.ali
+Z system.tasking.rendezvous%s  s-tasren.adb	s-tasren.ali
+Z system.tasking.stages%s  s-tassta.adb		s-tassta.ali
+
+D ada.ads		20260430083320 76789da1 ada%s
+D a-comlin.ads		20260430083320 4aa66568 ada.command_line%s
+D a-except.ads		20260430083320 8699d7ff ada.exceptions%s
+D a-finali.ads		20260430083320 099c16e4 ada.finalization%s
+D a-inteio.ads		20260430083320 f64b89a4 ada.integer_text_io%s
+D a-ioexce.ads		20260430083320 40018c65 ada.io_exceptions%s
+D a-reatim.ads		20260430083320 d11673fd ada.real_time%s
+D a-stream.ads		20260430083320 cb01a8f8 ada.streams%s
+D a-string.ads		20260430083320 90ac6797 ada.strings%s
+D a-sttebu.ads		20260430083320 f1ad67a2 ada.strings.text_buffers%s
+D a-stuten.ads		20260430083320 c6ced0ae ada.strings.utf_encoding%s
+D a-tags.ads		20260430083320 2dbf449c ada.tags%s
+D a-textio.ads		20260430083320 34ef47de ada.text_io%s
+D a-tiinio.ads		20260430083320 76699c8f ada.text_io.integer_io%s
+D a-unccon.ads		20260430083320 0e9b276f ada.unchecked_conversion%s
+D interfac.ads		20260430083320 9111f9c1 interfaces%s
+D i-c.ads		20260430083320 dbdd3be7 interfaces.c%s
+D i-cstrin.ads		20260430083320 49eced87 interfaces.c.strings%s
+D i-cstrea.ads		20260430083320 ffd01b9d interfaces.c_streams%s
+D main.adb		20261205210710 e561ecdd main%b
+D system.ads		20260430083320 898beeee system%s
+D s-atacco.ads		20260430083320 5868e3ba system.address_to_access_conversions%s
+D s-conca2.ads		20260430083320 b5fb73f7 system.concat_2%s
+D s-crtl.ads		20260430083320 823b6536 system.crtl%s
+D s-exctab.ads		20260430083320 91bef6ef system.exception_table%s
+D s-ficobl.ads		20260430083320 dc5161d4 system.file_control_block%s
+D s-finroo.ads		20260430083320 0a7c3ed4 system.finalization_root%s
+D s-imagei.ads		20260430083320 11a376a2 system.image_i%s
+D s-imgint.ads		20260430083320 86836590 system.img_int%s
+D s-multip.ads		20260430083320 38ac9f73 system.multiprocessors%s
+D s-osinte.ads		20260430083320 35a74841 system.os_interface%s
+D s-oslock.ads		20260430083320 88eb514b system.os_locks%s
+D s-parame.ads		20260430083320 a1aeab5c system.parameters%s
+D s-putima.ads		20260430083320 1b989439 system.put_images%s
+D s-secsta.ads		20260430083320 578279f5 system.secondary_stack%s
+D s-soflin.ads		20260430083320 5d88fdea system.soft_links%s
+D s-stache.ads		20260430083320 0b81c1fe system.stack_checking%s
+D s-stausa.ads		20260430083320 f470ae2d system.stack_usage%s
+D s-stalib.ads		20260430083320 1c9580f6 system.standard_library%s
+D s-stoele.ads		20260430083320 ccded4e8 system.storage_elements%s
+D s-tasinf.ads		20260430083320 601f6b72 system.task_info%s
+D s-taspri.ads		20260430083320 af22d192 system.task_primitives%s
+D s-taprop.ads		20260430083320 6a572f54 system.task_primitives.operations%s
+D s-taskin.ads		20260430083320 e3b5765b system.tasking%s
+D s-taprob.ads		20260430083320 acd6094d system.tasking.protected_objects%s
+D s-tpoben.ads		20260430083320 60ad3dae system.tasking.protected_objects.entries%s
+D s-tasren.ads		20260430083320 a67a9949 system.tasking.rendezvous%s
+D s-tassta.ads		20260430083320 cca55c94 system.tasking.stages%s
+D s-traent.ads		20260430083320 c81cbf8c system.traceback_entries%s
+D s-unstyp.ads		20260430083320 fa2a7f59 system.unsigned_types%s
+D s-wchcon.ads		20260430083320 d9032363 system.wch_con%s
+D s-win32.ads		20260430083320 f77987dc system.win32%s
+G a e
+G c Z b b [main standard 24 11 none]
+X 1 ada.ads
+18K9*Ada 22e8 20|20r6 20r31 21r6 21r31 22r6 22r31 129r9 132r9
+X 2 a-comlin.ads
+40K13*Command_Line 148e21 20|22w10 22r35
+74I9*Exit_Status<integer>
+77i4*Failure{74I9} 20|81r24 94r27 131r24 134r24
+79U14*Set_Exit_Status 20|81s7 94s10 131s7 134s7
+X 5 a-inteio.ads
+18K13*Integer_Text_IO[14|46] 20|21w10 21r35
+X 13 a-textio.ads
+58K13*Text_IO 785e16 20|20w10 20r35 129r13 132r13
+284U14*New_Line 20|124s10
+515U14*Put 20|74s4 76s4 86s7 88s7 100s10 120s10 122s10
+565U14*Put_Line 20|73s4 80s7 93s10 117s7 130s7 133s7
+604X4*End_Error 20|132r21
+605X4*Data_Error 20|129r21
+X 14 a-tiinio.ads
+62U14*Get 20|77s4[5|18] 89s7[5|18] 90s7[5|18] 102s13[5|18]
+85U14*Put 20|75s4[5|18] 87s7[5|18] 121s10[5|18] 123s10[5|18]
+X 20 main.adb
+24U11*Main 24b11 135l5 135t9
+25i4 Max_Budgets{integer} 28r47 75r9 79r25 80r112
+26i4 Max_Operations{integer} 30r40 92r28 93r115
+28I12 Budget_Index{integer} 38r32 46r28 51r17 54r29 109r24 109r48
+30A9 Operation_Array(integer)<integer> 34r18
+32R9 Budget 36e14 38r49
+33i7 Initial{integer} 58r34 89m24
+34a7 Ops{30A9} 60r45 102m30
+35i7 Op_Count{natural} 59r39 98m19
+38A9 Budget_Array(32R9)<integer> 40r14
+40a4 Budgets{38A9} 58r16 59r21 60r27 89m12 89r12 98m7 102m18 102r18
+45T14 Budget_Task 48l8 48e19 50b14 66l8 66t19 109r69
+46Y13 Start 46>20 54b14 56l11 56t16 113s22
+46i20 Index{28I12} 55r21
+47Y13 Report 47<21 63b14 65l11 65t17 119s22
+47i21 Value{integer} 64m10 64r10
+51i7 Current{28I12} 55m10 58r25 59r30 60r36
+52i7 Total{integer} 58m7 60m10 60r19 64r19
+54i21 Index{28I12}
+59i11 I{integer} 60r50
+63i22 Value{integer}
+68i4 N{integer} 77m9 79r7 79r21 85r18 109r62
+69i4 M{integer} 90m12 92r10 92r24 98r31 99r10 101r24
+70i4 Result{integer} 119m30 123r15
+85i8 I{integer} 87r12 89r21 98r16 102r27
+101i14 J{integer} 102r35
+109a7 Workers(45T14) 112r16 113r10 118r16 119r10
+112i11 I{integer} 113r19 113r29
+118i11 I{integer} 119r19 121r15
+X 38 s-stausa.ads
+206U14*Initialize 207i<c,__gnat_stack_usage_initialize>22
+265U14*Output_Results 269i<c,__gnat_stack_usage_output_results>22
+

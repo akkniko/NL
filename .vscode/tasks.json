@@ -1,0 +1,40 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "F#: build & run",
+      "type": "shell",
+      "command": "powershell -NoProfile -ExecutionPolicy Bypass -File run.ps1",
+      "options": { "cwd": "${workspaceFolder}/converting-data/f#" },
+      "problemMatcher": []
+    },
+    {
+      "label": "Julia: run",
+      "type": "shell",
+      "command": "julia main.jl",
+      "options": { "cwd": "${workspaceFolder}/converting-data/julia" },
+      "problemMatcher": []
+    },
+    {
+      "label": "Clojure: run",
+      "type": "shell",
+      "command": "clojure main.clj",
+      "options": { "cwd": "${workspaceFolder}/converting-data/clojure" },
+      "problemMatcher": []
+    },
+    {
+      "label": "Swift: build",
+      "type": "shell",
+      "command": "swiftc main.swift -o geojson.exe",
+      "options": { "cwd": "${workspaceFolder}/converting-data/swift" },
+      "problemMatcher": []
+    },
+    {
+      "label": "Swift: run",
+      "type": "shell",
+      "command": ".\\geojson.exe",
+      "options": { "cwd": "${workspaceFolder}/converting-data/swift" },
+      "problemMatcher": []
+    }
+  ]
+}

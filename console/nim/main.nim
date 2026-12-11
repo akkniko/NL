@@ -13,7 +13,6 @@
 #  Сборка и запуск:
 #    nim c -d:release main.nim
 #    main.exe < id.txt
-#    main.exe <id>
 
 import std/[os, strutils]
 
